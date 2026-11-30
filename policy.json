@@ -1,0 +1,46 @@
+{
+  "config": {},
+  "domains": [
+    {
+      "name": "www.cypresscardetailing.us",
+      "apexName": "cypresscardetailing.us",
+      "redirect": "cypresscardetailing.us",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "cypresscardetailing.us",
+      "apexName": "cypresscardetailing.us",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    }
+  ],
+  "files": [
+    "/404.html",
+    "/about/index.html",
+    "/assets/cypress-buffer-closeup.jpg",
+    "/assets/cypress-bumper-polish.jpg",
+    "/assets/cypress-cabin-vacuum.jpg",
+    "/assets/cypress-foam-wheel.jpg",
+    "/assets/cypress-headlight-wipe.jpg",
+    "/assets/cypress-suds-garage.jpg",
+    "/assets/cypress-wheel-wash-grass.jpg",
+    "/assets/cypress-window-sponge.jpg",
+    "/assets/favicon.svg",
+    "/assets/logo.svg",
+    "/contact/index.html",
+    "/index.html",
+    "/llms.txt",
+    "/robots.txt",
+    "/script.js",
+    "/services/exterior-car-detailing/index.html",
+    "/services/headlight-restoration/index.html",
+    "/services/index.html",
+    "/services/interior-car-detailing/index.html",
+    "/services/mobile-car-wash/index.html",
+    "/site.webmanifest",
+    "/sitemap.xml",
+    "/styles.css"
+  ]
+}
