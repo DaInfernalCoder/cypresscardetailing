@@ -11,7 +11,7 @@ function redirect(url,path,status=308) { const dest = new URL(path,url); if (!de
 export default {
  async fetch(request,env) {
   const url=new URL(request.url), p=url.pathname;
-  if(url.protocol==='http:'){url.protocol='https:';if(url.hostname.startsWith('www.'))url.hostname=url.hostname.slice(4);return Response.redirect(url.href,301);}
+  if(url.protocol==='http:'||(request.headers.get('cf-visitor')||'').includes('"http"')){url.protocol='https:';if(url.hostname.startsWith('www.'))url.hostname=url.hostname.slice(4);return Response.redirect(url.href,301);}
   const host=policy.domains.find(d=>d.name===url.hostname);
   if(host?.redirect) return redirect(url,'https://'+host.redirect+p,host.redirectStatusCode||308);
   for(const rule of policy.config.redirects||[]) {
