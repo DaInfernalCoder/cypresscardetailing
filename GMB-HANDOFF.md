@@ -1,17 +1,15 @@
-# Cypress Mobile Car Detailing — handoff
+# Cypress Mobile Car Detailing Co — handoff
 
-Outcome: launch car-detailing GMB site + pack. Pin from gmbreview.shop/map (planned pins).
-- Name: Cypress Mobile Car Detailing (niche car detailing)
-- Address: 9935 Barker Cypress Rd, Cypress, TX 77433 (placeId ChIJnVK8u4rWQIYRaFFB-faQD2U; lat 29.922017, lng -95.68706)
-- Phone: +1 346-534-6466 (new GHL number bought 2026-11-30; friendly name/whisper config pending)
-- Domain: cypresscardetailing.us registered 2026-11-30, 1 yr, autoRenew off, .us C21/P1. Cloudflare zone + NS pending.
+- GMB name: Cypress Mobile Car Detailing Co (pin from gmbreview.shop/map)
+- Address: 9935 Barker Cypress Rd, Cypress, TX 77433 | Phone +1 346-534-6466 (new GHL number, named + whisper set, CSV row 59)
+- Domain: cypresscardetailing.us (Spaceship, 1 yr, autoRenew off). NS = hasslo/vivienne.ns.cloudflare.com saved 2026-11-30; propagation PENDING (zone `pending`).
+- Repo DaInfernalCoder/cypresscardetailing (Actions deploy, Worker `cypresscardetailing`); fallback https://cypresscardetailing.sumit-gmb-sites.workers.dev. Apex + www attached to the Worker; Purelymail DNS records imported.
+- Site builder: ~/gmb-build/rebuild/site_cypress.py (original design: Young Serif/Hanken, bayou green + copper, arch photo, highway-sign badge).
+- Done: site, logo, GMB pack (GMB-INFO/SOURCES/logo/4 covers/4 photos), scheduler entry+routes deployed + server sync copied, Review Kit address/quote roster deployed, sheet Backlinks rows A–C, /make queued (no Google account capacity: unassigned).
 
-## Tasks
-- [x] domain bought, GHL number bought, phone CSV row 59
-- [ ] GHL number: friendly name, Call Connect off, whisper "Cypress Mobile Car Detailing"
-- [ ] Cloudflare zone + Spaceship nameservers
-- [ ] original site (own design/copy/logo/photos; no clone), repo cypresscardetailing
-- [ ] scheduler entry + routes + deploy + sync; mailbox; Review Kit; sheet; /make queue
-- [ ] GMB pack, Search Console prompt
-
-Next: GHL number config, then site design.
+## Open
+- [ ] Sumit: run `bash "/Users/sumit/Documents/gmb/_GMB Operations/mailbox-setup/finish-mailboxes.sh" "/Users/sumit/Documents/gmb/_GMB Operations/mailbox-setup/mailboxes-batch-2026-11-30.txt"`
+- [ ] Verify custom domain HTTPS + /scheduling once DNS propagates; run seo_check/cwv_check on https://cypresscardetailing.us
+- [ ] SEO architecture gap: site has home/services(4)/about/contact only; checklist also wants locations (+nested service-in-city), reviews, gallery, blog (3-5), faq (seo_check: 91 BLOCK on workers.dev).
+- [ ] Google Search Console TXT token from Sumit.
+- [ ] After Google profile exists: paste Maps link in /make (adds review link, names).

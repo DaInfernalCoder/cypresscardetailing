@@ -1,5 +1,37 @@
 {
-  "config": {},
+  "config": {
+    "headers": [
+      {
+        "source": "/(.*)",
+        "headers": [
+          {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "Permissions-Policy",
+            "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      }
+    ]
+  },
   "domains": [
     {
       "name": "www.cypresscardetailing.us",
@@ -29,9 +61,39 @@
     "/assets/cypress-window-sponge.jpg",
     "/assets/favicon.svg",
     "/assets/logo.svg",
+    "/blog/how-often-to-detail-a-car-in-cypress-tx/index.html",
+    "/blog/how-to-choose-a-mobile-car-detailer-in-cypress/index.html",
+    "/blog/index.html",
+    "/blog/mobile-detailing-vs-drive-through-car-wash/index.html",
+    "/blog/signs-your-car-interior-needs-a-deep-clean/index.html",
+    "/c4e91b7a2d5f4e08a6b3917d2c8f5a60.txt",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/bridgeland-cypress-tx/exterior-car-detailing-bridgeland/index.html",
+    "/locations/bridgeland-cypress-tx/headlight-restoration-bridgeland/index.html",
+    "/locations/bridgeland-cypress-tx/index.html",
+    "/locations/bridgeland-cypress-tx/interior-car-detailing-bridgeland/index.html",
+    "/locations/bridgeland-cypress-tx/mobile-car-wash-bridgeland/index.html",
+    "/locations/cypress-tx/exterior-car-detailing-cypress/index.html",
+    "/locations/cypress-tx/headlight-restoration-cypress/index.html",
+    "/locations/cypress-tx/index.html",
+    "/locations/cypress-tx/interior-car-detailing-cypress/index.html",
+    "/locations/cypress-tx/mobile-car-wash-cypress/index.html",
+    "/locations/fairfield-cypress-tx/exterior-car-detailing-fairfield/index.html",
+    "/locations/fairfield-cypress-tx/headlight-restoration-fairfield/index.html",
+    "/locations/fairfield-cypress-tx/index.html",
+    "/locations/fairfield-cypress-tx/interior-car-detailing-fairfield/index.html",
+    "/locations/fairfield-cypress-tx/mobile-car-wash-fairfield/index.html",
+    "/locations/index.html",
+    "/locations/towne-lake-cypress-tx/exterior-car-detailing-towne-lake/index.html",
+    "/locations/towne-lake-cypress-tx/headlight-restoration-towne-lake/index.html",
+    "/locations/towne-lake-cypress-tx/index.html",
+    "/locations/towne-lake-cypress-tx/interior-car-detailing-towne-lake/index.html",
+    "/locations/towne-lake-cypress-tx/mobile-car-wash-towne-lake/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/services/exterior-car-detailing/index.html",

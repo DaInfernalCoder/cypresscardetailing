@@ -1,20 +1,38 @@
 # Cypress Mobile Car Detailing Co
 
-> Mobile car detailing in Cypress, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
+> Mobile car detailing in Cypress, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing, done at your address. Call or book online.
 
-## Business facts
+## Key facts
 - Name: Cypress Mobile Car Detailing Co
 - Address: 9935 Barker Cypress Rd, Cypress, TX 77433
 - Phone: +1 346-534-6466
 - Booking: https://cypresscardetailing.us/scheduling
-- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service area: Cypress, TX, including Towne Lake, Fairfield and Bridgeland
+- Pricing: Basic interior $200, Premium interior $250, exterior wash +$50, headlight polishing quoted
 
-## Pages
-- [Home](https://cypresscardetailing.us/)
-- [Services](https://cypresscardetailing.us/services/)
+## Services
 - [Interior Car Detailing](https://cypresscardetailing.us/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://cypresscardetailing.us/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://cypresscardetailing.us/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://cypresscardetailing.us/services/headlight-restoration/)
+
+## Locations
+- [Cypress, TX](https://cypresscardetailing.us/locations/cypress-tx/)
+- [Towne Lake, Cypress, TX](https://cypresscardetailing.us/locations/towne-lake-cypress-tx/)
+- [Fairfield, Cypress, TX](https://cypresscardetailing.us/locations/fairfield-cypress-tx/)
+- [Bridgeland, Cypress, TX](https://cypresscardetailing.us/locations/bridgeland-cypress-tx/)
+
+## Guides
+- [How Often Should You Detail a Car in Cypress, TX?](https://cypresscardetailing.us/blog/how-often-to-detail-a-car-in-cypress-tx/)
+- [How to Choose a Mobile Car Detailer in Cypress](https://cypresscardetailing.us/blog/how-to-choose-a-mobile-car-detailer-in-cypress/)
+- [7 Signs Your Car Interior Needs a Deep Clean](https://cypresscardetailing.us/blog/signs-your-car-interior-needs-a-deep-clean/)
+- [Mobile Detailing vs. a Drive-Through Car Wash](https://cypresscardetailing.us/blog/mobile-detailing-vs-drive-through-car-wash/)
+
+## Pages
+- [Services](https://cypresscardetailing.us/services/)
+- [Locations](https://cypresscardetailing.us/locations/)
+- [FAQ](https://cypresscardetailing.us/faq/)
+- [Reviews](https://cypresscardetailing.us/reviews/)
+- [Gallery](https://cypresscardetailing.us/gallery/)
 - [About](https://cypresscardetailing.us/about/)
 - [Contact](https://cypresscardetailing.us/contact/)
