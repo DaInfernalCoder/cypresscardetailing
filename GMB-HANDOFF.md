@@ -8,8 +8,8 @@
 - Done: site, logo, GMB pack (GMB-INFO/SOURCES/logo/4 covers/4 photos), scheduler entry+routes deployed + server sync copied, Review Kit address/quote roster deployed, sheet Backlinks rows A–C, /make queued (no Google account capacity: unassigned).
 
 ## Open
-- [ ] Sumit: run `bash "/Users/sumit/Documents/gmb/_GMB Operations/mailbox-setup/finish-mailboxes.sh" "/Users/sumit/Documents/gmb/_GMB Operations/mailbox-setup/mailboxes-batch-2026-11-30.txt"`
+- [x] (Sumit ran it; NOTE car detailing needs no mailbox per 2026-11-30 rule, mailbox info@cypresscardetailing.us now exists, SMTP test failed ESOCKET) `bash "/Users/sumit/Documents/gmb/_GMB Operations/mailbox-setup/finish-mailboxes.sh" "/Users/sumit/Documents/gmb/_GMB Operations/mailbox-setup/mailboxes-batch-2026-11-30.txt"`
 - [ ] Verify custom domain HTTPS + /scheduling once DNS propagates; run seo_check/cwv_check on https://cypresscardetailing.us
-- [ ] SEO architecture gap: site has home/services(4)/about/contact only; checklist also wants locations (+nested service-in-city), reviews, gallery, blog (3-5), faq (seo_check: 91 BLOCK on workers.dev).
+- [x] SEO architecture built (37 pages, seo_check 0 BLOCK, report in seo/REPORT.md) — was: SEO architecture gap: site has home/services(4)/about/contact only; checklist also wants locations (+nested service-in-city), reviews, gallery, blog (3-5), faq (seo_check: 91 BLOCK on workers.dev).
 - [ ] Google Search Console TXT token from Sumit.
 - [ ] After Google profile exists: paste Maps link in /make (adds review link, names).
